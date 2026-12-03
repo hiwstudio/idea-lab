@@ -1,0 +1,1 @@
+{"action": "upload", "file": "C:\\Users\\ALLTRON\\channel\\channels\\throughcut\\completed-shorts\\throughcut-cox-andromeda-time-travel-short-final.mp4", "expression": "(()=>{const e=document.querySelector('button[data-e2e=select_video_button]');if(!e)return false;e.click();return true})()", "waitMs": 6000, "account": "throughcut"}

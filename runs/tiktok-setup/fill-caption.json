@@ -1,0 +1,1 @@
+{"account":"throughcut","action":"fill","expression":"(()=>{const e=document.querySelector('[contenteditable=true].public-DraftEditor-content');if(!e)return false;e.focus();return true})()","text":"Mike Tyson on discipline: doing what you hate to do, but doing it like you love it. From The Joe Rogan Experience #1532. #MikeTyson #Discipline #Throughcut","waitMs":1000}

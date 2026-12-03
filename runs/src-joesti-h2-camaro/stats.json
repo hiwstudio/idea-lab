@@ -1,0 +1,16 @@
+{
+  "duration_sec": 248.66,
+  "cuts": 4,
+  "cuts_per_sec": 0.02,
+  "first_cut_sec": 103.67,
+  "median_shot_sec": 19.43,
+  "mean_shot_sec": 23.43,
+  "longest_shot_sec": 32.4,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\_src-dl\\joesti-h2-camaro.webm",
+  "cut_times": [
+    103.67,
+    136.07,
+    155.51,
+    173.97
+  ]
+}

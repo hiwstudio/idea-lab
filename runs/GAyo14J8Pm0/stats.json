@@ -1,0 +1,17 @@
+{
+  "duration_sec": 27.7,
+  "cuts": 4,
+  "cuts_per_sec": 0.14,
+  "first_cut_sec": 0.04,
+  "median_shot_sec": 7.2,
+  "mean_shot_sec": 8.09,
+  "longest_shot_sec": 11.73,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\GAyo14J8Pm0\\source.webm",
+  "cut_times": [
+    0.04,
+    11.77,
+    18.97,
+    24.31
+  ],
+  "hook_words": "And you're prime, and Floyd in his prime, what's it going to look like? &gt;&gt; I told Floyd, bro. I said, \"Big bro, when we going to spar, or something? Because I just want to know what it feel like"
+}

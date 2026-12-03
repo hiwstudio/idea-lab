@@ -1,0 +1,19 @@
+{
+  "duration_sec": 33.12,
+  "cuts": 6,
+  "cuts_per_sec": 0.18,
+  "first_cut_sec": 2.81,
+  "median_shot_sec": 1.97,
+  "mean_shot_sec": 5.52,
+  "longest_shot_sec": 17.0,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\ac-top-5.6M\\source.webm",
+  "cut_times": [
+    2.81,
+    4.64,
+    6.61,
+    8.01,
+    13.41,
+    30.41
+  ],
+  "hook_words": "Breakfast, we've got leftover scrapple. &gt;&gt; [music] [music] &gt;&gt; Sucks. Oh. Scrapple is not one of those foods where the 2-second rule applies. Stuff like that does happen from time to time, so I always bring a backup meal. We"
+}

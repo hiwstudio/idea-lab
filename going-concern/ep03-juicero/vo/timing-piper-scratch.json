@@ -1,0 +1,863 @@
+{
+ "episode": "ep03-juicero",
+ "engine": "piper",
+ "voice": "piper-lessac",
+ "scratch": true,
+ "total_sec": 628.8,
+ "items": [
+  {
+   "i": 0,
+   "kind": "visual",
+   "start": 0.0,
+   "dur": 4.0,
+   "text": "visual: juicero-own-making-juice-720p.webm \u2014 the press closing, juice running into the glass. Company's own fo"
+  },
+  {
+   "i": 1,
+   "kind": "visual",
+   "start": 4.0,
+   "dur": 4.0,
+   "text": "visual: bloomberg-400-juicer-720p.webm \u2014 hold on the burned-in line:"
+  },
+  {
+   "i": 2,
+   "kind": "card",
+   "start": 8.0,
+   "dur": 8.52,
+   "text": "Juicero says that you need this super-powered press, which can squeeze with up to four tons of force\u2026"
+  },
+  {
+   "i": 3,
+   "kind": "visual",
+   "start": 16.52,
+   "dur": 4.0,
+   "text": "hard cut, no transition: Bloomberg's two hands squeezing the identical pack into an identical glass. Hold unti"
+  },
+  {
+   "i": 4,
+   "kind": "say",
+   "start": 20.52,
+   "dur": 3.76,
+   "text": "Juicero sold a juice press for six hundred and ninety-nine dollars."
+  },
+  {
+   "i": 5,
+   "kind": "say",
+   "start": 24.28,
+   "dur": 6.54,
+   "text": "It raised more than one hundred and twenty million dollars. Google's venture arm put money in. So did Kleiner Perkins."
+  },
+  {
+   "i": 6,
+   "kind": "say",
+   "start": 30.82,
+   "dur": 2.12,
+   "text": "It was in business for seventeen months."
+  },
+  {
+   "i": 7,
+   "kind": "visual",
+   "start": 32.94,
+   "dur": 4.0,
+   "text": "visual: two dates on screen, nothing else \u2014 31 MARCH 2016 / 1 SEPTEMBER 2017"
+  },
+  {
+   "i": 8,
+   "kind": "say",
+   "start": 36.94,
+   "dur": 1.22,
+   "text": "And the machine worked."
+  },
+  {
+   "i": 9,
+   "kind": "say",
+   "start": 38.16,
+   "dur": 1.39,
+   "text": "That was never the problem."
+  },
+  {
+   "i": 10,
+   "kind": "visual",
+   "start": 39.55,
+   "dur": 8.0,
+   "text": "visual: juicero-own-making-juice \u2014 kitchen beauty shots, no narration for 8 seconds"
+  },
+  {
+   "i": 11,
+   "kind": "say",
+   "start": 47.55,
+   "dur": 9.03,
+   "text": "Doug Evans had spent fourteen years in juice before this. He backed Organic Avenue, the first cold-pressed juice store in New York, in two thousand and two."
+  },
+  {
+   "i": 12,
+   "kind": "say",
+   "start": 56.59,
+   "dur": 5.6,
+   "text": "He was not a technology founder who discovered juice. He was a juice founder who discovered Silicon Valley."
+  },
+  {
+   "i": 13,
+   "kind": "say",
+   "start": 62.18,
+   "dur": 3.92,
+   "text": "The pitch was one sentence, and everyone understood it immediately."
+  },
+  {
+   "i": 14,
+   "kind": "say",
+   "start": 66.11,
+   "dur": 1.29,
+   "text": "Keurig, for juice."
+  },
+  {
+   "i": 15,
+   "kind": "beat",
+   "start": 67.4,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 16,
+   "kind": "say",
+   "start": 68.3,
+   "dur": 3.34,
+   "text": "Hold onto that sentence. The whole company is inside it."
+  },
+  {
+   "i": 17,
+   "kind": "visual",
+   "start": 71.64,
+   "dur": 4.0,
+   "text": "visual: juicero-own-getstarted \u2014 unboxing sequence"
+  },
+  {
+   "i": 18,
+   "kind": "say",
+   "start": 75.64,
+   "dur": 5.92,
+   "text": "You bought the press. You subscribed to the packs. The packs came from Juicero, and only from Juicero."
+  },
+  {
+   "i": 19,
+   "kind": "say",
+   "start": 81.56,
+   "dur": 4.82,
+   "text": "March the thirty-first, two thousand and sixteen. Six hundred and ninety-nine dollars."
+  },
+  {
+   "i": 20,
+   "kind": "visual",
+   "start": 86.38,
+   "dur": 4.0,
+   "text": "visual: hold on the press, static"
+  },
+  {
+   "i": 21,
+   "kind": "say",
+   "start": 90.38,
+   "dur": 3.63,
+   "text": "The machine was not a gimmick. This is the part that gets left out."
+  },
+  {
+   "i": 22,
+   "kind": "say",
+   "start": 94.01,
+   "dur": 8.6,
+   "text": "A hardware investor named Ben Einstein took one apart. He had disassembled hundreds of consumer products. He put this one in the top five percent for complexity"
+  },
+  {
+   "i": 23,
+   "kind": "say",
+   "start": 102.62,
+   "dur": 6.77,
+   "text": "Custom parts throughout. Injection moulding with multiple slides and actions. A glossy, Apple-grade finish on the housing."
+  },
+  {
+   "i": 24,
+   "kind": "say",
+   "start": 109.38,
+   "dur": 4.19,
+   "text": "The polymer for the white components went through eight revisions before anyone accepted it."
+  },
+  {
+   "i": 25,
+   "kind": "say",
+   "start": 113.58,
+   "dur": 7.05,
+   "text": "And the press did exactly what the marketing said. Four tons of force. Juicero's own comparison was the weight of two Teslas."
+  },
+  {
+   "i": 26,
+   "kind": "say",
+   "start": 120.62,
+   "dur": 1.39,
+   "text": "None of that was a lie."
+  },
+  {
+   "i": 27,
+   "kind": "beat",
+   "start": 122.02,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 28,
+   "kind": "say",
+   "start": 122.92,
+   "dur": 14.3,
+   "text": "It is worth being precise about what people invested in, because it was not stupidity. Cold-pressed juice was a real and growing category. The subscription mode"
+  },
+  {
+   "i": 29,
+   "kind": "say",
+   "start": 137.22,
+   "dur": 2.97,
+   "text": "Every individual piece of this company was competent."
+  },
+  {
+   "i": 30,
+   "kind": "beat",
+   "start": 140.19,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 31,
+   "kind": "say",
+   "start": 141.09,
+   "dur": 2.21,
+   "text": "And it was not left to the founder for long."
+  },
+  {
+   "i": 32,
+   "kind": "say",
+   "start": 143.3,
+   "dur": 11.16,
+   "text": "October, two thousand and sixteen. Seven months after launch. Doug Evans steps down as chief executive. He is replaced by Jeff Dunn, formerly the president of C"
+  },
+  {
+   "i": 33,
+   "kind": "visual",
+   "start": 154.46,
+   "dur": 4.0,
+   "text": "visual: press release text on screen, held"
+  },
+  {
+   "i": 34,
+   "kind": "say",
+   "start": 158.46,
+   "dur": 8.94,
+   "text": "Evans stays on as chairman of the board. The announcement calls the change a logical step, and says he will continue to drive the company's vision and strategic"
+  },
+  {
+   "i": 35,
+   "kind": "say",
+   "start": 167.39,
+   "dur": 6.51,
+   "text": "Read that as what it is. The investors brought in a beverage executive with thirty years of distribution behind him."
+  },
+  {
+   "i": 36,
+   "kind": "say",
+   "start": 173.91,
+   "dur": 4.18,
+   "text": "The adults had arrived, six months before anything went publicly wrong."
+  },
+  {
+   "i": 37,
+   "kind": "say",
+   "start": 178.09,
+   "dur": 13.68,
+   "text": "Remember that when we get to what happened next, because the decision that killed this company was not made by a first-time founder who did not know better. It "
+  },
+  {
+   "i": 38,
+   "kind": "say",
+   "start": 191.76,
+   "dur": 3.98,
+   "text": "The tell is not in the machine. It is in what the machine had to check first."
+  },
+  {
+   "i": 39,
+   "kind": "visual",
+   "start": 195.75,
+   "dur": 12.0,
+   "text": "visual: juicero-own-getstarted-720p.webm \u2014 the QR scan and Wi-Fi pairing, from Juicero's own setup video. Play"
+  },
+  {
+   "i": 40,
+   "kind": "say",
+   "start": 207.75,
+   "dur": 6.75,
+   "text": "Every pack carried a QR code. The press read it, went out to the internet, and confirmed the pack before it would squeeze."
+  },
+  {
+   "i": 41,
+   "kind": "say",
+   "start": 214.49,
+   "dur": 3.01,
+   "text": "If the pack was past its date, the press refused."
+  },
+  {
+   "i": 42,
+   "kind": "say",
+   "start": 217.5,
+   "dur": 1.95,
+   "text": "The company called that food safety."
+  },
+  {
+   "i": 43,
+   "kind": "beat",
+   "start": 219.45,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 44,
+   "kind": "say",
+   "start": 220.35,
+   "dur": 3.61,
+   "text": "Now go back to that one-sentence pitch. Keurig, for juice."
+  },
+  {
+   "i": 45,
+   "kind": "say",
+   "start": 223.96,
+   "dur": 2.17,
+   "text": "Keurig had already run this experiment."
+  },
+  {
+   "i": 46,
+   "kind": "visual",
+   "start": 226.13,
+   "dur": 4.0,
+   "text": "visual: hold on a static frame of the Juicero press while the Keurig dates appear"
+  },
+  {
+   "i": 47,
+   "kind": "say",
+   "start": 230.13,
+   "dur": 9.73,
+   "text": "August, two thousand and fourteen. Keurig launches the 2.0 brewer. It carries a lockout that reads a special ink on the lid and refuses any pod that is not auth"
+  },
+  {
+   "i": 48,
+   "kind": "say",
+   "start": 239.86,
+   "dur": 9.37,
+   "text": "February, two thousand and fifteen. A competitor ships a small piece of plastic called the Freedom Clip. It defeats the lockout permanently. It costs nothing."
+  },
+  {
+   "i": 49,
+   "kind": "say",
+   "start": 249.23,
+   "dur": 7.13,
+   "text": "May the sixth, two thousand and fifteen. Keurig reports its second quarter. Brewer and accessory sales are down twenty-three percent."
+  },
+  {
+   "i": 50,
+   "kind": "say",
+   "start": 256.36,
+   "dur": 6.32,
+   "text": "On the call, the chief executive is asked about the reusable filter \u2014 the one the 2.0 had locked out."
+  },
+  {
+   "i": 51,
+   "kind": "visual",
+   "start": 262.67,
+   "dur": 4.0,
+   "text": "visual: the quote on screen, held, no motion"
+  },
+  {
+   "i": 52,
+   "kind": "card",
+   "start": 266.67,
+   "dur": 10.45,
+   "text": "Quite honestly, we were wrong. We underestimated the passion the consumer had for this. We missed it. We shouldn't have taken it away."
+  },
+  {
+   "i": 53,
+   "kind": "say",
+   "start": 277.12,
+   "dur": 1.36,
+   "text": "Keurig put the filter back."
+  },
+  {
+   "i": 54,
+   "kind": "beat",
+   "start": 278.48,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 55,
+   "kind": "say",
+   "start": 279.38,
+   "dur": 4.93,
+   "text": "Ten months later, Juicero shipped a press that phones a server before it will squeeze a bag."
+  },
+  {
+   "i": 56,
+   "kind": "visual",
+   "start": 284.32,
+   "dur": 4.0,
+   "text": "visual: back to the press, still"
+  },
+  {
+   "i": 57,
+   "kind": "say",
+   "start": 288.32,
+   "dur": 3.52,
+   "text": "Nobody objected at the time. It read as sophistication."
+  },
+  {
+   "i": 58,
+   "kind": "beat",
+   "start": 291.83,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 59,
+   "kind": "say",
+   "start": 292.73,
+   "dur": 1.76,
+   "text": "And the lock outlived the founder."
+  },
+  {
+   "i": 60,
+   "kind": "say",
+   "start": 294.5,
+   "dur": 7.67,
+   "text": "Evans hands over in October. The Coca-Cola executive takes the chair. The quarterly reviews happen. The board meets, with Evans still on it."
+  },
+  {
+   "i": 61,
+   "kind": "say",
+   "start": 302.17,
+   "dur": 1.53,
+   "text": "The QR check stays."
+  },
+  {
+   "i": 62,
+   "kind": "say",
+   "start": 303.71,
+   "dur": 11.51,
+   "text": "Nobody in that building looked at the one company Juicero had named as its own model, and at the lockout that company had publicly blamed for a twenty-six perce"
+  },
+  {
+   "i": 63,
+   "kind": "beat",
+   "start": 315.21,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 64,
+   "kind": "say",
+   "start": 316.11,
+   "dur": 5.69,
+   "text": "But a machine built to verify a pack is a machine built on one assumption \u2014 that the pack needs the machine."
+  },
+  {
+   "i": 65,
+   "kind": "say",
+   "start": 321.8,
+   "dur": 4.86,
+   "text": "Juicero was not selling a press. It was selling a subscription, and the press was the lock."
+  },
+  {
+   "i": 66,
+   "kind": "say",
+   "start": 326.66,
+   "dur": 5.13,
+   "text": "Which is a workable business, right up until somebody checks whether the lock is attached to anything."
+  },
+  {
+   "i": 67,
+   "kind": "say",
+   "start": 331.8,
+   "dur": 2.93,
+   "text": "April the nineteenth, two thousand and seventeen."
+  },
+  {
+   "i": 68,
+   "kind": "visual",
+   "start": 334.72,
+   "dur": 35.0,
+   "text": "visual: bloomberg-400-juicer-720p.webm \u2014 play the test through, unnarrated, ~35 seconds. This is the retention"
+  },
+  {
+   "i": 69,
+   "kind": "say",
+   "start": 369.72,
+   "dur": 4.77,
+   "text": "Bloomberg's reporters squeezed the packs by hand. Same juice. Sometimes faster."
+  },
+  {
+   "i": 70,
+   "kind": "beat",
+   "start": 374.49,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 71,
+   "kind": "say",
+   "start": 375.39,
+   "dur": 2.9,
+   "text": "The company's answer is the part worth reading closely."
+  },
+  {
+   "i": 72,
+   "kind": "say",
+   "start": 378.3,
+   "dur": 2.04,
+   "text": "Juicero did not dispute the test."
+  },
+  {
+   "i": 73,
+   "kind": "say",
+   "start": 380.34,
+   "dur": 4.57,
+   "text": "The next day, April the twentieth, the chief executive published a response."
+  },
+  {
+   "i": 74,
+   "kind": "say",
+   "start": 384.91,
+   "dur": 11.37,
+   "text": "Jeff Dunn had been in the job since November. Forty years in food before that \u2014 Coca-Cola, then Bolthouse Farms, then Campbell Fresh. He had been an investor in"
+  },
+  {
+   "i": 75,
+   "kind": "say",
+   "start": 396.28,
+   "dur": 3.25,
+   "text": "He titled the post \"A Note from Juicero's New CEO.\""
+  },
+  {
+   "i": 76,
+   "kind": "beat",
+   "start": 399.53,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 77,
+   "kind": "say",
+   "start": 400.43,
+   "dur": 2.87,
+   "text": "He described what had happened that week as hacking."
+  },
+  {
+   "i": 78,
+   "kind": "visual",
+   "start": 403.3,
+   "dur": 4.0,
+   "text": "visual: the phrase on screen, from the post"
+  },
+  {
+   "i": 79,
+   "kind": "card",
+   "start": 407.3,
+   "dur": 4.68,
+   "text": "We know hacking consumer products is nothing new."
+  },
+  {
+   "i": 80,
+   "kind": "say",
+   "start": 411.98,
+   "dur": 2.79,
+   "text": "The hacking was people squeezing a bag with their hands."
+  },
+  {
+   "i": 81,
+   "kind": "beat",
+   "start": 414.76,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 82,
+   "kind": "say",
+   "start": 415.66,
+   "dur": 5.5,
+   "text": "Then he set out what the press was actually for. This is the first item on his list. In full."
+  },
+  {
+   "i": 83,
+   "kind": "visual",
+   "start": 421.17,
+   "dur": 4.0,
+   "text": "visual: the quote on screen, held long, no motion"
+  },
+  {
+   "i": 84,
+   "kind": "card",
+   "start": 425.17,
+   "dur": 10.45,
+   "text": "The first closed loop food safety system that allows us to remotely disable Produce Packs if there is, for example, a spinach recall."
+  },
+  {
+   "i": 85,
+   "kind": "beat",
+   "start": 435.62,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 86,
+   "kind": "say",
+   "start": 436.52,
+   "dur": 0.88,
+   "text": "Read that again."
+  },
+  {
+   "i": 87,
+   "kind": "say",
+   "start": 437.4,
+   "dur": 10.27,
+   "text": "The defence of a six-hundred-and-ninety-nine-dollar juice press, offered by its own chief executive, on the worst day the company had ever had, is that it can s"
+  },
+  {
+   "i": 88,
+   "kind": "beat",
+   "start": 447.68,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 89,
+   "kind": "say",
+   "start": 448.58,
+   "dur": 3.88,
+   "text": "On the hand-squeezing itself, his words were that what you get is \u2014"
+  },
+  {
+   "i": 90,
+   "kind": "visual",
+   "start": 452.45,
+   "dur": 4.0,
+   "text": "visual: quote card"
+  },
+  {
+   "i": 91,
+   "kind": "card",
+   "start": 456.45,
+   "dur": 8.52,
+   "text": "a mediocre (and maybe very messy) experience that you won't want to repeat once, let alone every day."
+  },
+  {
+   "i": 92,
+   "kind": "say",
+   "start": 464.97,
+   "dur": 3.84,
+   "text": "And then he made an offer. For thirty days, any customer, new or old."
+  },
+  {
+   "i": 93,
+   "kind": "visual",
+   "start": 468.82,
+   "dur": 4.0,
+   "text": "visual: quote card, held"
+  },
+  {
+   "i": 94,
+   "kind": "card",
+   "start": 472.82,
+   "dur": 7.37,
+   "text": "if you send us your Press, we'll refund the money you paid for it. Period."
+  },
+  {
+   "i": 95,
+   "kind": "beat",
+   "start": 480.19,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 96,
+   "kind": "say",
+   "start": 481.09,
+   "dur": 3.03,
+   "text": "That is the confession. Not the video. The reply to it."
+  },
+  {
+   "i": 97,
+   "kind": "say",
+   "start": 484.12,
+   "dur": 8.06,
+   "text": "A company does not offer to buy back a year's worth of its own product, one day after a news story, unless it already knows what the story cost it."
+  },
+  {
+   "i": 98,
+   "kind": "beat",
+   "start": 492.17,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 99,
+   "kind": "say",
+   "start": 493.07,
+   "dur": 4.88,
+   "text": "The price came down from six hundred and ninety-nine dollars to three hundred and ninety-nine."
+  },
+  {
+   "i": 100,
+   "kind": "visual",
+   "start": 497.95,
+   "dur": 4.0,
+   "text": "visual: press, static, held longer than is comfortable"
+  },
+  {
+   "i": 101,
+   "kind": "say",
+   "start": 501.95,
+   "dur": 2.25,
+   "text": "By June, a quarter of the staff were gone."
+  },
+  {
+   "i": 102,
+   "kind": "say",
+   "start": 504.2,
+   "dur": 3.22,
+   "text": "By then Juicero was losing about four million dollars a month."
+  },
+  {
+   "i": 103,
+   "kind": "say",
+   "start": 507.42,
+   "dur": 10.99,
+   "text": "Put those two numbers next to each other. Four million a month, against a machine that had just been shown to be optional on camera, sold to customers who had a"
+  },
+  {
+   "i": 104,
+   "kind": "say",
+   "start": 518.41,
+   "dur": 2.46,
+   "text": "There was no version of the next quarter that worked."
+  },
+  {
+   "i": 105,
+   "kind": "say",
+   "start": 520.87,
+   "dur": 7.98,
+   "text": "September the first, two thousand and seventeen. The Friday of the Labor Day weekend, when American business closes early and news goes to die."
+  },
+  {
+   "i": 106,
+   "kind": "say",
+   "start": 528.85,
+   "dur": 9.2,
+   "text": "Juicero suspended sales of the press and the packs, offered to buy the presses back from its own customers, and went looking for someone to purchase the company"
+  },
+  {
+   "i": 107,
+   "kind": "say",
+   "start": 538.05,
+   "dur": 1.1,
+   "text": "Seventeen months."
+  },
+  {
+   "i": 108,
+   "kind": "visual",
+   "start": 539.15,
+   "dur": 4.0,
+   "text": "visual: the machine, alone, no motion"
+  },
+  {
+   "i": 109,
+   "kind": "say",
+   "start": 543.15,
+   "dur": 7.15,
+   "text": "The presses were repurchased. The intellectual property was put up for sale. The hundred and twenty million dollars did not come back."
+  },
+  {
+   "i": 110,
+   "kind": "say",
+   "start": 550.3,
+   "dur": 4.23,
+   "text": "Nothing here was fraud. Nobody was charged. Nobody was sued for it."
+  },
+  {
+   "i": 111,
+   "kind": "say",
+   "start": 554.53,
+   "dur": 2.24,
+   "text": "That is what makes it worth thirteen minutes."
+  },
+  {
+   "i": 112,
+   "kind": "beat",
+   "start": 556.77,
+   "dur": 0.9,
+   "text": ""
+  },
+  {
+   "i": 113,
+   "kind": "say",
+   "start": 557.67,
+   "dur": 10.25,
+   "text": "Every part of Juicero was executed well. The engineering was excellent. The supply chain worked. The juice was good. The finish on the housing went through eigh"
+  },
+  {
+   "i": 114,
+   "kind": "say",
+   "start": 567.92,
+   "dur": 11.59,
+   "text": "The company built a four-ton press to protect a subscription, ten months after the company it named as its own model had stood up in front of analysts and said,"
+  },
+  {
+   "i": 115,
+   "kind": "visual",
+   "start": 579.5,
+   "dur": 4.0,
+   "text": "visual: return to the opening frame \u2014 the press closing"
+  },
+  {
+   "i": 116,
+   "kind": "say",
+   "start": 583.5,
+   "dur": 1.57,
+   "text": "The four tons were real."
+  },
+  {
+   "i": 117,
+   "kind": "say",
+   "start": 585.07,
+   "dur": 1.73,
+   "text": "They were just never necessary."
+  },
+  {
+   "i": 118,
+   "kind": "visual",
+   "start": 586.8,
+   "dur": 3.0,
+   "text": "hold, silence, 3 seconds"
+  },
+  {
+   "i": 119,
+   "kind": "note",
+   "start": 589.8,
+   "dur": 0.0,
+   "text": "direction: no subscribe request, no outro card, no music sting \u2014 0 seconds"
+  },
+  {
+   "i": 120,
+   "kind": "visual",
+   "start": 589.8,
+   "dur": 35.0,
+   "text": "visual: fox-business-mitch-lowe-720p.mkv \u2014 Mitch Lowe, lower third reading MOVIEPASS FOUNDER & CEO, selling th"
+  },
+  {
+   "i": 121,
+   "kind": "visual",
+   "start": 624.8,
+   "dur": 4.0,
+   "text": "end card, 4 seconds, no voice: the episode title only"
+  }
+ ]
+}

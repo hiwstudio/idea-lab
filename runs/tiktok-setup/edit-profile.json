@@ -1,0 +1,1 @@
+{"account":"throughcut","action":"evaluate","expression":"(()=>{const e=document.querySelector('button[data-e2e=edit-profile-entrance]');if(!e)throw Error('Own-profile Edit profile unavailable');e.click();return true})()","snapshot":true,"waitMs":500}

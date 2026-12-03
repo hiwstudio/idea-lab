@@ -1,0 +1,306 @@
+[
+ {
+  "label": "MSSP",
+  "handle": "MattandShanesSecretPodcast",
+  "n": 29,
+  "ep_n": 0,
+  "ep_hours": 0.0,
+  "ep_med_views": 0,
+  "ep_med_min": 0,
+  "selfclip_n": 22,
+  "selfclip_pct": 75.86206896551724,
+  "per_week": 0,
+  "rival_n": 3,
+  "rival_med": 198807.0,
+  "rival_top": [
+   [
+    380394,
+    "Notorious Peepop"
+   ],
+   [
+    198807.0,
+    "432Clips"
+   ],
+   [
+    143350,
+    "Matt & Shane's Secret Clips"
+   ]
+  ]
+ },
+ {
+  "label": "Theo Von",
+  "handle": "TheoVon",
+  "n": 876,
+  "ep_n": 689,
+  "ep_hours": 1097.0494444444444,
+  "ep_med_views": 416000,
+  "ep_med_min": 93.46666666666667,
+  "selfclip_n": 127,
+  "selfclip_pct": 14.497716894977168,
+  "per_week": 0,
+  "rival_n": 2,
+  "rival_med": 508144.75,
+  "rival_top": [
+   [
+    881746.0,
+    "Comedy Burst"
+   ],
+   [
+    134543.5,
+    "FunnyOrNah?"
+   ]
+  ]
+ },
+ {
+  "label": "Bad Friends",
+  "handle": "BadFriends",
+  "n": 359,
+  "ep_n": 356,
+  "ep_hours": 427.4580555555556,
+  "ep_med_views": 1300000.0,
+  "ep_med_min": 72.28333333333333,
+  "selfclip_n": 2,
+  "selfclip_pct": 0.5571030640668524,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 3143924.0,
+  "rival_top": [
+   [
+    3143924.0,
+    "Couch Laughs"
+   ]
+  ]
+ },
+ {
+  "label": "Kill Tony",
+  "handle": "KillTony",
+  "n": 573,
+  "ep_n": 548,
+  "ep_hours": 1052.173888888889,
+  "ep_med_views": 609500.0,
+  "ep_med_min": 114.04166666666667,
+  "selfclip_n": 16,
+  "selfclip_pct": 2.7923211169284468,
+  "per_week": 0,
+  "rival_n": 4,
+  "rival_med": 2017133.5,
+  "rival_top": [
+   [
+    5920955.0,
+    "Adam Ray"
+   ],
+   [
+    2317981.0,
+    "Vertides"
+   ],
+   [
+    1716286.0,
+    "Raymonday that never ends"
+   ]
+  ]
+ },
+ {
+  "label": "TigerBelly",
+  "handle": "TigerBelly",
+  "n": 612,
+  "ep_n": 563,
+  "ep_hours": 776.1116666666667,
+  "ep_med_views": 311000,
+  "ep_med_min": 81.3,
+  "selfclip_n": 21,
+  "selfclip_pct": 3.4313725490196076,
+  "per_week": 0,
+  "rival_n": 0,
+  "rival_med": 0,
+  "rival_top": []
+ },
+ {
+  "label": "Basement Yard",
+  "handle": "TheBasementYard",
+  "n": 528,
+  "ep_n": 423,
+  "ep_hours": 520.5388888888889,
+  "ep_med_views": 480000,
+  "ep_med_min": 70.51666666666667,
+  "selfclip_n": 87,
+  "selfclip_pct": 16.477272727272727,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 106057,
+  "rival_top": [
+   [
+    106057,
+    "Floppy Poppy"
+   ]
+  ]
+ },
+ {
+  "label": "Whatever",
+  "handle": "whatever",
+  "n": 182,
+  "ep_n": 6,
+  "ep_hours": 9.160833333333333,
+  "ep_med_views": 1600000.0,
+  "ep_med_min": 64.70833333333333,
+  "selfclip_n": 159,
+  "selfclip_pct": 87.36263736263736,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 195325,
+  "rival_top": [
+   [
+    195325,
+    "Brian Atlas"
+   ]
+  ]
+ },
+ {
+  "label": "Fighter & Kid",
+  "handle": "TheFighterandTheKid",
+  "n": 2118,
+  "ep_n": 1132,
+  "ep_hours": 1712.6108333333334,
+  "ep_med_views": 127500.0,
+  "ep_med_min": 88.925,
+  "selfclip_n": 540,
+  "selfclip_pct": 25.495750708215297,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 7443601.5,
+  "rival_top": [
+   [
+    7443601.5,
+    "Ben Lionel Scott"
+   ]
+  ]
+ },
+ {
+  "label": "Stavvy's World",
+  "handle": "StavvysWorld",
+  "n": 204,
+  "ep_n": 198,
+  "ep_hours": 356.8930555555556,
+  "ep_med_views": 249500.0,
+  "ep_med_min": 108.525,
+  "selfclip_n": 6,
+  "selfclip_pct": 2.9411764705882355,
+  "per_week": 0,
+  "rival_n": 0,
+  "rival_med": 0,
+  "rival_top": []
+ },
+ {
+  "label": "Bertcast",
+  "handle": "bertkreischer",
+  "n": 1309,
+  "ep_n": 710,
+  "ep_hours": 1214.7475,
+  "ep_med_views": 79500.0,
+  "ep_med_min": 99.23333333333333,
+  "selfclip_n": 479,
+  "selfclip_pct": 36.59281894576012,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 118565,
+  "rival_top": [
+   [
+    118565,
+    "Bert Kreischer"
+   ]
+  ]
+ },
+ {
+  "label": "Trash Tuesday",
+  "handle": "TrashTuesday",
+  "n": 289,
+  "ep_n": 289,
+  "ep_hours": 345.6286111111111,
+  "ep_med_views": 85000,
+  "ep_med_min": 70.58333333333333,
+  "selfclip_n": 0,
+  "selfclip_pct": 0.0,
+  "per_week": 0,
+  "rival_n": 0,
+  "rival_med": 0,
+  "rival_top": []
+ },
+ {
+  "label": "YMH",
+  "handle": "ymhstudios",
+  "n": 3175,
+  "ep_n": 2760,
+  "ep_hours": 3489.551111111111,
+  "ep_med_views": 79000.0,
+  "ep_med_min": 70.51666666666667,
+  "selfclip_n": 261,
+  "selfclip_pct": 8.220472440944881,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 481893.0,
+  "rival_top": [
+   [
+    481893.0,
+    "ComedyCompilations"
+   ]
+  ]
+ },
+ {
+  "label": "85 South",
+  "handle": "The85SouthShow",
+  "n": 2064,
+  "ep_n": 1199,
+  "ep_hours": 1708.3327777777777,
+  "ep_med_views": 106000,
+  "ep_med_min": 84.41666666666667,
+  "selfclip_n": 489,
+  "selfclip_pct": 23.691860465116278,
+  "per_week": 0,
+  "rival_n": 2,
+  "rival_med": 140053.75,
+  "rival_top": [
+   [
+    169518.5,
+    "Space God"
+   ],
+   [
+    110589,
+    "FaceTee"
+   ]
+  ]
+ },
+ {
+  "label": "Joe Budden",
+  "handle": "JoeBuddenTV",
+  "n": 5318,
+  "ep_n": 1627,
+  "ep_hours": 3025.385277777778,
+  "ep_med_views": 271000,
+  "ep_med_min": 126.58333333333333,
+  "selfclip_n": 1513,
+  "selfclip_pct": 28.45054531778864,
+  "per_week": 0,
+  "rival_n": 0,
+  "rival_med": 0,
+  "rival_top": []
+ },
+ {
+  "label": "Are You Garbage",
+  "handle": "AreYouGarbage",
+  "n": 730,
+  "ep_n": 672,
+  "ep_hours": 756.1705555555556,
+  "ep_med_views": 134000.0,
+  "ep_med_min": 66.975,
+  "selfclip_n": 36,
+  "selfclip_pct": 4.931506849315069,
+  "per_week": 0,
+  "rival_n": 1,
+  "rival_med": 24617.5,
+  "rival_top": [
+   [
+    24617.5,
+    "The Comedy Nut"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,263 @@
+[
+ {
+  "n": 0,
+  "kind": "visual",
+  "start": 0.0,
+  "dur": 4.0,
+  "cue": "visual: juicero-own-making-juice-720p.webm \u2014 the press closing, juice running into the glass. Company's own fo",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 1,
+  "kind": "visual",
+  "start": 4.0,
+  "dur": 4.0,
+  "cue": "visual: bloomberg-400-juicer-720p.webm \u2014 hold on the burned-in line:",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 2,
+  "kind": "card",
+  "start": 8.0,
+  "dur": 8.52,
+  "cue": "Juicero says that you need this super-powered press, which can squeeze with up to four tons of force\u2026",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 3,
+  "kind": "visual",
+  "start": 16.52,
+  "dur": 20.09,
+  "cue": "hard cut, no transition: Bloomberg's two hands squeezing the identical pack into an identical glass. Hold unti",
+  "vo_words": 38,
+  "vo_lines": 3
+ },
+ {
+  "n": 4,
+  "kind": "visual",
+  "start": 36.61,
+  "dur": 6.93,
+  "cue": "visual: two dates on screen, nothing else \u2014 31 MARCH 2016 / 1 SEPTEMBER 2017",
+  "vo_words": 9,
+  "vo_lines": 2
+ },
+ {
+  "n": 5,
+  "kind": "visual",
+  "start": 43.54,
+  "dur": 36.64,
+  "cue": "visual: juicero-own-making-juice \u2014 kitchen beauty shots, no narration for 8 seconds",
+  "vo_words": 68,
+  "vo_lines": 5
+ },
+ {
+  "n": 6,
+  "kind": "visual",
+  "start": 80.18,
+  "dur": 17.06,
+  "cue": "visual: juicero-own-getstarted \u2014 unboxing sequence",
+  "vo_words": 30,
+  "vo_lines": 2
+ },
+ {
+  "n": 7,
+  "kind": "visual",
+  "start": 97.24,
+  "dur": 73.95,
+  "cue": "visual: hold on the press, static",
+  "vo_words": 171,
+  "vo_lines": 10
+ },
+ {
+  "n": 8,
+  "kind": "visual",
+  "start": 171.19,
+  "dur": 43.97,
+  "cue": "visual: press release text on screen, held",
+  "vo_words": 105,
+  "vo_lines": 5
+ },
+ {
+  "n": 9,
+  "kind": "visual",
+  "start": 215.16,
+  "dur": 33.17,
+  "cue": "visual: juicero-own-getstarted-720p.webm \u2014 the QR scan and Wi-Fi pairing, from Juicero's own setup video. Play",
+  "vo_words": 55,
+  "vo_lines": 5
+ },
+ {
+  "n": 10,
+  "kind": "visual",
+  "start": 248.33,
+  "dur": 43.55,
+  "cue": "visual: hold on a static frame of the Juicero press while the Keurig dates appear",
+  "vo_words": 95,
+  "vo_lines": 4
+ },
+ {
+  "n": 11,
+  "kind": "visual",
+  "start": 291.88,
+  "dur": 4.0,
+  "cue": "visual: the quote on screen, held, no motion",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 12,
+  "kind": "card",
+  "start": 295.88,
+  "dur": 18.87,
+  "cue": "Quite honestly, we were wrong. We underestimated the passion the consumer had for this. We missed it. We shouldn't have taken it away.",
+  "vo_words": 22,
+  "vo_lines": 2
+ },
+ {
+  "n": 13,
+  "kind": "visual",
+  "start": 314.75,
+  "dur": 57.11,
+  "cue": "visual: back to the press, still",
+  "vo_words": 134,
+  "vo_lines": 9
+ },
+ {
+  "n": 14,
+  "kind": "visual",
+  "start": 371.86,
+  "dur": 75.01,
+  "cue": "visual: bloomberg-400-juicer-720p.webm \u2014 play the test through, unnarrated, ~35 seconds. This is the retention",
+  "vo_words": 86,
+  "vo_lines": 7
+ },
+ {
+  "n": 15,
+  "kind": "visual",
+  "start": 446.87,
+  "dur": 4.0,
+  "cue": "visual: the phrase on screen, from the post",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 16,
+  "kind": "card",
+  "start": 450.87,
+  "dur": 15.09,
+  "cue": "We know hacking consumer products is nothing new.",
+  "vo_words": 30,
+  "vo_lines": 2
+ },
+ {
+  "n": 17,
+  "kind": "visual",
+  "start": 465.96,
+  "dur": 4.0,
+  "cue": "visual: the quote on screen, held long, no motion",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 18,
+  "kind": "card",
+  "start": 469.96,
+  "dur": 28.6,
+  "cue": "The first closed loop food safety system that allows us to remotely disable Produce Packs if there is, for example, a spinach recall.",
+  "vo_words": 43,
+  "vo_lines": 3
+ },
+ {
+  "n": 19,
+  "kind": "visual",
+  "start": 498.56,
+  "dur": 4.0,
+  "cue": "visual: quote card",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 20,
+  "kind": "card",
+  "start": 502.56,
+  "dur": 13.8,
+  "cue": "a mediocre (and maybe very messy) experience that you won't want to repeat once, let alone every day.",
+  "vo_words": 14,
+  "vo_lines": 1
+ },
+ {
+  "n": 21,
+  "kind": "visual",
+  "start": 516.36,
+  "dur": 4.0,
+  "cue": "visual: quote card, held",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 22,
+  "kind": "card",
+  "start": 520.36,
+  "dur": 30.67,
+  "cue": "if you send us your Press, we'll refund the money you paid for it. Period.",
+  "vo_words": 56,
+  "vo_lines": 3
+ },
+ {
+  "n": 23,
+  "kind": "visual",
+  "start": 551.03,
+  "dur": 49.48,
+  "cue": "visual: press, static, held longer than is comfortable",
+  "vo_words": 115,
+  "vo_lines": 7
+ },
+ {
+  "n": 24,
+  "kind": "visual",
+  "start": 600.51,
+  "dur": 42.77,
+  "cue": "visual: the machine, alone, no motion",
+  "vo_words": 99,
+  "vo_lines": 5
+ },
+ {
+  "n": 25,
+  "kind": "visual",
+  "start": 643.28,
+  "dur": 8.21,
+  "cue": "visual: return to the opening frame \u2014 the press closing",
+  "vo_words": 10,
+  "vo_lines": 2
+ },
+ {
+  "n": 26,
+  "kind": "visual",
+  "start": 651.49,
+  "dur": 3.0,
+  "cue": "hold, silence, 3 seconds",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 27,
+  "kind": "visual",
+  "start": 654.49,
+  "dur": 35.0,
+  "cue": "visual: fox-business-mitch-lowe-720p.mkv \u2014 Mitch Lowe, lower third reading MOVIEPASS FOUNDER & CEO, selling th",
+  "vo_words": 0,
+  "vo_lines": 0
+ },
+ {
+  "n": 28,
+  "kind": "visual",
+  "start": 689.49,
+  "dur": 4.0,
+  "cue": "end card, 4 seconds, no voice: the episode title only",
+  "vo_words": 0,
+  "vo_lines": 0
+ }
+]

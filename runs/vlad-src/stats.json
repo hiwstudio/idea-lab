@@ -1,0 +1,16 @@
+{
+  "duration_sec": 260.34,
+  "cuts": 4,
+  "cuts_per_sec": 0.02,
+  "first_cut_sec": 4.92,
+  "median_shot_sec": 50.72,
+  "mean_shot_sec": 60.24,
+  "longest_shot_sec": 99.47,
+  "source_file": "C:\\Users\\ALLTRON\\AppData\\Local\\Temp\\claude\\C--Users-ALLTRON\\f1703aaa-c6c8-4a72-bc48-440eaedd8668\\scratchpad\\vlad.mp4",
+  "cut_times": [
+    4.92,
+    104.4,
+    134.93,
+    185.64
+  ]
+}

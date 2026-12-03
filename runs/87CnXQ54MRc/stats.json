@@ -1,0 +1,19 @@
+{
+  "duration_sec": 22.66,
+  "cuts": 6,
+  "cuts_per_sec": 0.26,
+  "first_cut_sec": 1.87,
+  "median_shot_sec": 1.43,
+  "mean_shot_sec": 2.21,
+  "longest_shot_sec": 5.37,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\87CnXQ54MRc\\source.webm",
+  "cut_times": [
+    1.87,
+    3.31,
+    6.01,
+    6.24,
+    7.54,
+    12.91
+  ],
+  "hook_words": "How about Mike Tyson if he was your size? &gt;&gt; Mike Tyson was my size? &gt;&gt; Stylistically. &gt;&gt; I would beat him. Easy. And Mike Tyson is well respected, but my size Mike Tyson? I think Mike Tyson beat those"
+}

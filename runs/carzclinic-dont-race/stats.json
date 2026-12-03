@@ -1,0 +1,33 @@
+{
+  "duration_sec": 32.86,
+  "cuts": 20,
+  "cuts_per_sec": 0.61,
+  "first_cut_sec": 2.01,
+  "median_shot_sec": 1.4,
+  "mean_shot_sec": 1.48,
+  "longest_shot_sec": 3.4,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\carzclinic-dont-race\\source.webm",
+  "cut_times": [
+    2.01,
+    3.31,
+    3.37,
+    5.67,
+    8.57,
+    10.91,
+    12.51,
+    13.67,
+    15.04,
+    18.44,
+    19.47,
+    21.04,
+    22.71,
+    24.57,
+    25.41,
+    27.61,
+    29.01,
+    29.04,
+    29.07,
+    30.11
+  ],
+  "hook_words": "Here's cars that you absolutely do not want to race. Just put your car in park already. First is this Dodge. But if you notice a Demon badge, just know that this boat is running only 1,025 horsepower. So, don't"
+}

@@ -1,0 +1,337 @@
+{
+  "observed_at_utc": "2026-10-04T15:31:48.929087+00:00",
+  "observed_at_local": "2026-10-04T09:31:48.929105-06:00",
+  "method": "YouTube Data API v3; existing read-only OAuth, existing public API key fallback; no external writes",
+  "channels": [
+    {
+      "slug": "throughcut",
+      "read_status": "ok",
+      "expected_channel_id": "UC48ZugnfstaG0R5qW71LUFA",
+      "channel_id": "UC48ZugnfstaG0R5qW71LUFA",
+      "title": "throughcut",
+      "statistics": {
+        "viewCount": "3",
+        "subscriberCount": "0",
+        "hiddenSubscriberCount": false,
+        "videoCount": "2"
+      },
+      "recent_logged_videos": [
+        {
+          "id": "SjaUYTutpUc",
+          "title": "Are We Alone? Brian Cox on the Great Silence",
+          "published_at": "2026-10-02T12:16:58Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "3",
+            "likeCount": "0",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "gKg-YyYY5Nk",
+          "title": "What Was Hidden Under the Amazon? | Joe Rogan & Graham Hancock",
+          "published_at": "2026-10-03T18:33:22Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "0",
+            "likeCount": "0",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        }
+      ],
+      "requested_ids_not_returned": []
+    },
+    {
+      "slug": "all-tron",
+      "read_status": "ok_public_only",
+      "expected_channel_id": "UC-wys3QjEK9dFlQAULrvmrg",
+      "oauth_read_status": "no_existing_read_token",
+      "channel_id": "UC-wys3QjEK9dFlQAULrvmrg",
+      "title": "all tron",
+      "statistics": {
+        "viewCount": "21",
+        "subscriberCount": "0",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4"
+      },
+      "recent_logged_videos": [
+        {
+          "id": "dWoj9DRB2-o",
+          "title": "The Ferrari Run Everyone Argued About",
+          "published_at": "2026-09-03T20:45:46Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "0",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "2EBxMQZ9p30",
+          "title": "Lamborghini Kept The V12. Here's What It Cost Them.",
+          "published_at": "2026-09-08T20:15:16Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "19",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "hwD9YSMwdXE",
+          "title": "Bugatti Kept The W16 Alive. Here's What The Heat Cost Them.",
+          "published_at": "2026-10-01T20:11:00Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "2",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "fj-XnhKjCmc",
+          "title": "NA V10 Sounds Ranked: M5 E60, R8 V10, Huracán, Carrera GT, LFA",
+          "published_at": "2026-10-04T13:34:11Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "11",
+            "likeCount": "1",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        }
+      ],
+      "requested_ids_not_returned": [],
+      "missing_id_meaning": "Unknown: public API nonreturn is not proof of private/deleted state"
+    },
+    {
+      "slug": "warriors-at-war",
+      "read_status": "ok",
+      "expected_channel_id": "UC6PET-K2OAXrtSkmUtBrPYA",
+      "channel_id": "UC6PET-K2OAXrtSkmUtBrPYA",
+      "title": "WARRIORSatWAR",
+      "statistics": {
+        "viewCount": "647453",
+        "subscriberCount": "348",
+        "hiddenSubscriberCount": false,
+        "videoCount": "208"
+      },
+      "recent_logged_videos": [
+        {
+          "id": "BVAvdEknW-I",
+          "title": "Chisora: Dana Operates Like a Slave Owner",
+          "published_at": "2026-10-03T20:13:10Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "1090",
+            "likeCount": "18",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "e_0CI52-fFM",
+          "title": "Ingle: AJ Spoke to Peter Fury for Insight",
+          "published_at": "2026-10-03T20:33:11Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "719",
+            "likeCount": "7",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "1"
+          }
+        },
+        {
+          "id": "M_m05Iri2A4",
+          "title": "Hooker: Paris Fan Flinched From Three Meters",
+          "published_at": "2026-10-03T20:53:12Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "2",
+            "likeCount": "0",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "Lasg4R5VgKU",
+          "title": "McGuigan: Benn Caught Eight Left Hooks in a Minute",
+          "published_at": "2026-10-03T21:13:06Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "293",
+            "likeCount": "3",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "hj3F01eU2rk",
+          "title": "Nelson: Surprised If Fury-Joshua Goes Past Five",
+          "published_at": "2026-10-03T21:33:40Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "977",
+            "likeCount": "6",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "gk4sNlKJPn8",
+          "title": "Froch: I'm Picking Tyson Fury on a Points Win",
+          "published_at": "2026-10-03T21:53:34Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "1291",
+            "likeCount": "13",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "1"
+          }
+        },
+        {
+          "id": "A7hrMh65DXI",
+          "title": "Dos Anjos: Open to a Fight With Conor",
+          "published_at": "2026-10-03T22:13:05Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "175",
+            "likeCount": "2",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "i5CBVehX4jA",
+          "title": "Top 5 Coldest Walk-Off Knockouts",
+          "published_at": "2026-10-04T13:43:42Z",
+          "privacy_status": "public",
+          "upload_status": "processed",
+          "scheduled_for": null,
+          "contains_synthetic_media": null,
+          "statistics": {
+            "viewCount": "24",
+            "likeCount": "5",
+            "dislikeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        }
+      ],
+      "requested_ids_not_returned": []
+    },
+    {
+      "slug": "recap-lab",
+      "read_status": "ok_public_only",
+      "expected_channel_id": "UCgUEu0liz5_oOSlPmj2KwFQ",
+      "error_type": "RefreshError",
+      "oauth_read_status": "read_failed",
+      "channel_id": "UCgUEu0liz5_oOSlPmj2KwFQ",
+      "title": "RecapLab",
+      "statistics": {
+        "viewCount": "103238",
+        "subscriberCount": "100",
+        "hiddenSubscriberCount": false,
+        "videoCount": "44"
+      },
+      "recent_logged_videos": [
+        {
+          "id": "hWs3oRCmy1k",
+          "title": "Why a Snow Shelter Needs Corners to Survive the Wind",
+          "published_at": "2026-08-22T12:29:26Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "4",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "1mLLGl5uBWg",
+          "title": "He Moved Tons of Snow in 4 Hours and Needed It to Freeze Overnight",
+          "published_at": "2026-08-22T20:53:30Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "7",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "_dV53KfXNVg",
+          "title": "He Moved 230 Cubic Feet of Snow to Survive One Night 10 Feet Down",
+          "published_at": "2026-08-22T22:17:10Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "10",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        },
+        {
+          "id": "3JkhHyJqFm0",
+          "title": "First Cast Squid on the South Coast in a Gale 🦑",
+          "published_at": "2026-08-23T12:08:16Z",
+          "privacy_status": "public",
+          "statistics": {
+            "viewCount": "8",
+            "likeCount": "0",
+            "favoriteCount": "0",
+            "commentCount": "0"
+          }
+        }
+      ],
+      "requested_ids_not_returned": [
+        "7dYbtomfJjk",
+        "EWw-mgopm48",
+        "WXkhXoYVaSY",
+        "iSZAwRwA3D4"
+      ],
+      "missing_id_meaning": "Unknown: public API nonreturn is not proof of private/deleted state"
+    }
+  ]
+}

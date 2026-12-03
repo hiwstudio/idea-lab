@@ -1,0 +1,33 @@
+{
+  "duration_sec": 55.8,
+  "cuts": 20,
+  "cuts_per_sec": 0.36,
+  "first_cut_sec": 4.54,
+  "median_shot_sec": 2.17,
+  "mean_shot_sec": 2.53,
+  "longest_shot_sec": 6.9,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\wd-top-32M\\source.webm",
+  "cut_times": [
+    4.54,
+    6.64,
+    9.14,
+    11.21,
+    18.11,
+    20.74,
+    22.77,
+    23.51,
+    24.61,
+    28.91,
+    31.97,
+    33.74,
+    36.47,
+    37.24,
+    39.41,
+    43.11,
+    46.37,
+    47.31,
+    50.44,
+    52.57
+  ],
+  "hook_words": "I don't mind being cold. I don't mind sleeping on the ground, and I don't mind being hungry. But, I only do one of those things at a time. So, tonight I'm eating like a king. &gt;&gt; [laughter] &gt;&gt; We're"
+}

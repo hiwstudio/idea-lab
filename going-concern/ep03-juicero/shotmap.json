@@ -1,0 +1,216 @@
+{
+ "_note": "Authored shot map. Each shot in vo/shots.json gets one entry keyed by shot number. segs = ordered [source, in-point] pairs; the last seg freeze-pads to fill any remainder. Sources are keys in tools/render_edit.py SOURCES. In-points chosen from contact sheets, not guessed.",
+ "0": {
+  "segs": [
+   [
+    "making",
+    88.0
+   ]
+  ],
+  "why": "cold open: press dispensing under '100% raw'"
+ },
+ "1": {
+  "segs": [
+   [
+    "bloomberg",
+    28.0
+   ]
+  ],
+  "why": "the four-tons claim, burned into Bloomberg's own frame"
+ },
+ "2": {
+  "segs": [
+   [
+    "bloomberg",
+    32.0,
+    8.52
+   ]
+  ],
+  "why": "continues into 'a test squeeze of our own'"
+ },
+ "3": {
+  "segs": [
+   [
+    "bloomberg",
+    36.0
+   ]
+  ],
+  "why": "the hands. 36-56s is exactly the 20s this shot needs"
+ },
+ "4": {
+  "card": "31 MARCH 2016\n1 SEPTEMBER 2017",
+  "style": "dates"
+ },
+ "5": {
+  "segs": [
+   [
+    "making",
+    8.0
+   ]
+  ],
+  "why": "kitchen beauty, company's own marketing"
+ },
+ "6": {
+  "segs": [
+   [
+    "getstarted",
+    0.0
+   ]
+  ],
+  "why": "unboxing"
+ },
+ "7": {
+  "segs": [
+   [
+    "making",
+    40.0
+   ],
+   [
+    "getstarted",
+    18.0
+   ],
+   [
+    "still:making@40",
+    0
+   ]
+  ],
+  "why": "teardown narration: press product shots, then the machine on the counter, then hold. 74s is too long for one static frame"
+ },
+ "8": {
+  "card": "OCTOBER 2016\n\nDoug Evans steps down as chief executive.\nHe stays on as chairman.",
+  "style": "fact",
+  "todo": "replace with the actual announcement text once sourced"
+ },
+ "9": {
+  "segs": [
+   [
+    "getstarted",
+    42.0
+   ]
+  ],
+  "why": "THE artifact: QR scan + 'PLACE YOUR PHONE HERE / CONNECTION LIGHT'"
+ },
+ "10": {
+  "segs": [
+   [
+    "still:getstarted@18",
+    0
+   ]
+  ],
+  "why": "static press while the Keurig dates land"
+ },
+ "11": {
+  "card": "Quite honestly, we were wrong. We underestimated the passion the consumer had for this. We missed it. We shouldn't have taken it away.",
+  "style": "quote",
+  "attrib": "Brian Kelley, CEO, Keurig Green Mountain \u2014 earnings call, 6 May 2015"
+ },
+ "12": {
+  "same_as": 11
+ },
+ "13": {
+  "segs": [
+   [
+    "bloomberg",
+    16.0
+   ],
+   [
+    "getstarted",
+    72.0
+   ],
+   [
+    "still:getstarted@18",
+    0
+   ]
+  ],
+  "why": "'you can only buy the packs if you have bought a machine' is on screen in Bloomberg at ~20s, which is exactly this narration"
+ },
+ "14": {
+  "segs": [
+   [
+    "bloomberg",
+    28.0,
+    27.8
+   ],
+   [
+    "still:bloomberg@52",
+    0
+   ]
+  ],
+  "why": "test through 28-55.8s (measured: source goes black at 56.222s), then hold on the compared glasses"
+ },
+ "15": {
+  "card": "We know hacking consumer products is nothing new.",
+  "style": "quote",
+  "attrib": "Jeff Dunn, CEO, Juicero \u2014 20 April 2017"
+ },
+ "16": {
+  "same_as": 15
+ },
+ "17": {
+  "card": "The first closed loop food safety system that allows us to remotely disable Produce Packs if there is, for example, a spinach recall.",
+  "style": "quote",
+  "attrib": "Jeff Dunn, CEO, Juicero \u2014 20 April 2017"
+ },
+ "18": {
+  "same_as": 17
+ },
+ "19": {
+  "card": "a mediocre (and maybe very messy) experience that you won't want to repeat once, let alone every day.",
+  "style": "quote",
+  "attrib": "Jeff Dunn, CEO, Juicero \u2014 20 April 2017"
+ },
+ "20": {
+  "same_as": 19
+ },
+ "21": {
+  "card": "if you send us your Press, we'll refund the money you paid for it. Period.",
+  "style": "quote",
+  "attrib": "Jeff Dunn, CEO, Juicero \u2014 20 April 2017"
+ },
+ "22": {
+  "same_as": 21
+ },
+ "23": {
+  "segs": [
+   [
+    "still:making@40",
+    0
+   ]
+  ],
+  "why": "'held longer than is comfortable' \u2014 the script asks for this"
+ },
+ "24": {
+  "segs": [
+   [
+    "still:getstarted@99",
+    0
+   ]
+  ],
+  "why": "the machine alone with the finished glass"
+ },
+ "25": {
+  "segs": [
+   [
+    "making",
+    88.0
+   ]
+  ],
+  "why": "return to the opening frame"
+ },
+ "26": {
+  "black": true
+ },
+ "27": {
+  "segs": [
+   [
+    "fox",
+    40.0
+   ]
+  ],
+  "why": "next episode's cold open \u2014 Mitch Lowe selling the $10 plan"
+ },
+ "28": {
+  "card": "JUICERO BUILT A FOUR-TON PRESS.\nTWO HANDS BEAT IT.",
+  "style": "endcard"
+ }
+}

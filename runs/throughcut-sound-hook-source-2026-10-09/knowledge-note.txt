@@ -1,0 +1,4 @@
+What: The owner proposed suspense audio at the opening of Throughcut Shorts after an ordinary Perfect Bar ad made them curious through ominous sound.
+Why: The proposed mechanism is anticipation through sound/image mismatch. It is a hypothesis, not measured retention evidence or an approved channel-wide requirement.
+Use when: Planning a topic-matched opening cue for Throughcut. Keep speech immediate and intelligible, resolve the cue at a meaningful turn, and use the shared audio library. Do not assume every Short needs horror music.
+Evidence: Shared chat 6ac8bc16-d0c0-83ea-9e4f-fd7b56a0d1b2; TikTok @perfectbar/video/7649156061957475615; 10.38s downloaded reference and inspected frames. TikTok credits howlingindicator; audio not auditioned. Proposal in idea-lab/idea-bank/throughcut-sound-hooks.md.

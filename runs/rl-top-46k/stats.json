@@ -1,0 +1,33 @@
+{
+  "duration_sec": 102.34,
+  "cuts": 20,
+  "cuts_per_sec": 0.2,
+  "first_cut_sec": 2.31,
+  "median_shot_sec": 3.8,
+  "mean_shot_sec": 5.09,
+  "longest_shot_sec": 13.78,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\rl-top-46k\\source.webm",
+  "cut_times": [
+    2.31,
+    11.45,
+    15.26,
+    17.22,
+    18.83,
+    25.6,
+    27.23,
+    28.84,
+    35.84,
+    38.21,
+    40.08,
+    50.79,
+    54.16,
+    61.57,
+    66.37,
+    69.08,
+    82.86,
+    85.63,
+    91.27,
+    99.07
+  ],
+  "hook_words": "That's not good. Uh our car doesn't want to start and it sounds like it's the battery. It's 0\u00b0 F right now, so I wouldn't be surprised if the battery is so cold that it just doesn't want to start."
+}

@@ -1,0 +1,14 @@
+{
+  "duration_sec": 175.16,
+  "cuts": 2,
+  "cuts_per_sec": 0.01,
+  "first_cut_sec": 51.44,
+  "median_shot_sec": 53.63,
+  "mean_shot_sec": 53.63,
+  "longest_shot_sec": 53.63,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\wheels-top-long\\source.webm",
+  "cut_times": [
+    51.44,
+    105.07
+  ]
+}

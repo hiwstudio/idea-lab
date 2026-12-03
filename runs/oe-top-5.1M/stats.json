@@ -1,0 +1,21 @@
+{
+  "duration_sec": 22.56,
+  "cuts": 8,
+  "cuts_per_sec": 0.35,
+  "first_cut_sec": 3.47,
+  "median_shot_sec": 2.3,
+  "mean_shot_sec": 2.42,
+  "longest_shot_sec": 6.77,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\oe-top-5.1M\\source.webm",
+  "cut_times": [
+    3.47,
+    10.24,
+    12.61,
+    14.37,
+    16.81,
+    16.84,
+    18.11,
+    20.41
+  ],
+  "hook_words": "You can see right here in the water there's an engine. &gt;&gt; Yeah, see it? See that's the propeller and the engine and the wing? [music] So that's a B-24 Liberator from World War right down there. Oh my goodness,"
+}

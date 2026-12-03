@@ -1,0 +1,18 @@
+{
+  "duration_sec": 32.98,
+  "cuts": 5,
+  "cuts_per_sec": 0.15,
+  "first_cut_sec": 2.61,
+  "median_shot_sec": 1.57,
+  "mean_shot_sec": 1.52,
+  "longest_shot_sec": 2.47,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\AcDNAv17iqk\\source.webm",
+  "cut_times": [
+    2.61,
+    3.07,
+    5.24,
+    7.71,
+    8.67
+  ],
+  "hook_words": "I am no boxer. I don't really consider Usyk to be a complete fighter. [music] I think the world knows what would happen if we were locked in the same room. Usyk is Usyk, man. He's He's one of the"
+}

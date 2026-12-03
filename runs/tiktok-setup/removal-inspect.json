@@ -1,0 +1,1 @@
+{"account":"throughcut","targetId":"A50E9C75A8CC35B0005BE3C038316FFC","action":"evaluate","expression":"({url:location.href,title:document.title,text:document.body.innerText.slice(0,18000),links:[...document.querySelectorAll('a[href]')].filter(e=>e.getBoundingClientRect().width>0).map(e=>({text:e.innerText,href:e.getAttribute('href')}))})"}

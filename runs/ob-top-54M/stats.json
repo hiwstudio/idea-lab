@@ -1,0 +1,27 @@
+{
+  "duration_sec": 49.42,
+  "cuts": 14,
+  "cuts_per_sec": 0.28,
+  "first_cut_sec": 14.47,
+  "median_shot_sec": 2.33,
+  "mean_shot_sec": 2.56,
+  "longest_shot_sec": 5.8,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\ob-top-54M\\source.webm",
+  "cut_times": [
+    14.47,
+    20.27,
+    24.54,
+    25.67,
+    28.34,
+    31.64,
+    32.41,
+    33.61,
+    35.21,
+    35.91,
+    37.34,
+    39.67,
+    43.61,
+    47.81
+  ],
+  "hook_words": "Poor Nathan, we get out here and starts complaining about his feet being cold. I'm like, \"Why? You have a pair of -60 boots.\" I look over and he's not wearing his boots, he's wearing his rain boots. And it's"
+}

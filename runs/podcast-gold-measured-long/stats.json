@@ -1,0 +1,24 @@
+{
+  "duration_sec": 90.0,
+  "cuts": 12,
+  "cuts_per_sec": 0.13,
+  "first_cut_sec": 4.14,
+  "median_shot_sec": 5.17,
+  "mean_shot_sec": 7.37,
+  "longest_shot_sec": 25.4,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\podcast-gold-long-ai\\sample.webm",
+  "cut_times": [
+    4.14,
+    9.14,
+    19.64,
+    24.84,
+    29.61,
+    34.77,
+    40.54,
+    45.04,
+    70.44,
+    75.57,
+    78.84,
+    85.17
+  ]
+}

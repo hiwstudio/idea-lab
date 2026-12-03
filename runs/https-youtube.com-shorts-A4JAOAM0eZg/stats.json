@@ -1,0 +1,30 @@
+{
+  "duration_sec": 175.98,
+  "cuts": 17,
+  "cuts_per_sec": 0.1,
+  "first_cut_sec": 1.74,
+  "median_shot_sec": 4.93,
+  "mean_shot_sec": 10.74,
+  "longest_shot_sec": 66.13,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\https-youtube.com-shorts-A4JAOAM0eZg\\source.webm",
+  "cut_times": [
+    1.74,
+    7.64,
+    11.67,
+    14.97,
+    28.54,
+    28.57,
+    34.41,
+    74.97,
+    82.37,
+    148.51,
+    148.54,
+    155.11,
+    171.74,
+    171.94,
+    171.97,
+    173.14,
+    173.54
+  ],
+  "hook_words": "What is the oldest creation story we know of? It is either Sumerian or Egyptian. These are the two places where writing was invented . There aren't many mythical tales or anything like that, but there are poems that tell"
+}

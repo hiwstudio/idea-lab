@@ -1,0 +1,13 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import json
+root=Path(r'C:\Users\ALLTRON\channel\Tiktok');acct=root/'throughcut';now=datetime.now(timezone.utc).isoformat();post='https://www.tiktok.com/@throughcut_/video/7697696163113307414'
+p=acct/'publishing/queue.json';q=json.loads(p.read_text(encoding='utf-8-sig'));j=next(x for x in q['jobs'] if x['content_id']=='cox-andromeda-time-travel');assert j.get('submit_attempt_started_utc')
+j.update(status='published',post_id='7697696163113307414',post_url=post,visibility='Everyone',published_verified_at_utc=now,last_verified_at_utc=now,verification_evidence=['qa/andromeda-submission.txt','qa/andromeda-status.txt']);j.pop('publication_hold',None)
+p.write_text(json.dumps(q,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+with (acct/'publishing/post-log.jsonl').open('a',encoding='utf-8') as f:f.write(json.dumps({'time_utc':now,'job_id':j['job_id'],'event':'studio_verification','status':'published','post_url':post,'visibility':'Everyone','submission_attempts':1,'ai_disclosure_owner_choice':j['ai_disclosure_owner_choice']})+'\n')
+p=root/'workspace/registry/accounts.json';r=json.loads(p.read_text());a=r['accounts'][0];a.update(latest_post_status='published',latest_post_url=post,latest_post_content_id=j['content_id']);p.write_text(json.dumps(r,indent=2)+'\n',encoding='utf-8')
+p=root/'workspace/registry/accounts.md';s=p.read_text(encoding='utf-8')+f'\n2026-10-17 replacement update: Cox Andromeda published once to Everyone with the approved caption. AI label left unchanged at explicit owner direction. Latest post: {post}. Tyson removal history retained.\n';p.write_text(s,encoding='utf-8')
+p=acct/'profile.md';s=p.read_text(encoding='utf-8').replace('Replacement selected: Cox Andromeda, not uploaded.',f'Replacement Cox Andromeda published to Everyone: {post}.');p.write_text(s,encoding='utf-8')
+p=acct/'docs/decisions.md';s=p.read_text(encoding='utf-8')+f'\n## 2026-10-17 — Authorized Andromeda publication\n\nOwner explicitly requested the selected Andromeda master and prepared caption. Owner chose to leave the AI-generated content label unchanged for this upload; no disclosure toggle was changed. Existing upload/caption preserved through browser timeouts, then submitted once after queue checkpoint. TikTok displayed Video published and Studio lists the 01:23 post as Everyone. Post: {post}. Original approved master hash verified; YouTube publication state unchanged.\n';p.write_text(s,encoding='utf-8')
+print(json.dumps({'post_url':post,'status':'published','visibility':'Everyone','submitted_once':True},indent=2))

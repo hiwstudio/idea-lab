@@ -1,0 +1,4 @@
+What: The owner wants the lab to understand and polish a content concept, specify its style and test approach, and prepare a handoff for HIW Studio. They explicitly state that the studio already knows production.
+Why: A handoff that reteaches or rebuilds the production system misses the requested creative work. The missing layer is the audience promise, storytelling device, episode scope and how audience response will inform the next batch.
+Use when: Preparing new-concept handoffs to HIW Studio; keep implementation with the studio and preserve unassigned channel identity.
+Evidence: Owner request on 2026-10-10 and runs/social-confidence-reframes-2026-10-10/HIW-STUDIO-HANDOFF.md. The six-post format and illustrated look are recommendations, not established owner preferences or measured winners.

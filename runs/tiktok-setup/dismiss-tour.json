@@ -1,0 +1,1 @@
+{"account":"throughcut","action":"evaluate","expression":"(()=>{const es=[...document.querySelectorAll('button')].filter(e=>e.innerText.trim()==='Got it'&&e.getBoundingClientRect().width>0);if(es.length!==1)throw Error('Expected one tour button');es[0].click();return {dismissed:true,editorPresent:!!document.querySelector('[contenteditable=true]')}})()"}

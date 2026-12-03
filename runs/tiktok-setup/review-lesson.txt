@@ -1,0 +1,4 @@
+What: TikTok Studio can temporarily show Content under review and Only me for an Everyone submission; the post URL may fail playback until moderation clears.
+Why: Submission acceptance, public visibility and playable delivery are separate checkpoints. A successful file upload or a transient player error does not establish final publication failure.
+Use when: Verifying browser-driven posts on any account. Save the accepted post ID, wait/recheck Studio, and never blindly resubmit during review. Check decoded advancing playback only after visibility clears.
+Evidence: Throughcut @throughcut_ pilot on 2026-10-17, post 7697631167998135574, submitted once on dedicated profile port 9401. Studio changed from under review/Only me to Everyone; the same post then played with readyState 4 and advancing currentTime. Account qa/tyson-public-status.txt and qa/tyson-playback.txt preserve receipts. SeatPass had the same review transition in earlier October tests.

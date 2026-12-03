@@ -1,0 +1,1 @@
+{"account":"throughcut","action":"evaluate","expression":"({url:location.href,text:document.body.innerText.slice(0,13000),links:[...document.querySelectorAll('a[href]')].filter(e=>e.getBoundingClientRect().width>0).map(e=>({text:e.innerText,href:e.getAttribute('href')})),dialogs:[...document.querySelectorAll('[role=dialog]')].map(e=>e.innerText)})"}

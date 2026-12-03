@@ -1,0 +1,14 @@
+{
+  "duration_sec": 34.04,
+  "cuts": 1,
+  "cuts_per_sec": 0.03,
+  "first_cut_sec": 29.07,
+  "median_shot_sec": null,
+  "mean_shot_sec": null,
+  "longest_shot_sec": null,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\LyTF533MeAg\\source.webm",
+  "cut_times": [
+    29.07
+  ],
+  "hook_words": "If I name some fighters, can you say yes or no? &gt;&gt; Yeah. &gt;&gt; Shakur Stevenson? &gt;&gt; Ryan Garcia? &gt;&gt; Devin Haney? &gt;&gt; Isaac Cruz? &gt;&gt; Yeah, but there's two people I already beat already, but yeah. &gt;&gt; Errol Spence?"
+}

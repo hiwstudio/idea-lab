@@ -1,0 +1,20 @@
+{
+  "duration_sec": 60.02,
+  "cuts": 7,
+  "cuts_per_sec": 0.12,
+  "first_cut_sec": 4.47,
+  "median_shot_sec": 6.85,
+  "mean_shot_sec": 6.92,
+  "longest_shot_sec": 16.1,
+  "source_file": "C:\\Users\\ALLTRON\\idea-lab\\runs\\cb-top-84M\\source.webm",
+  "cut_times": [
+    4.47,
+    7.01,
+    13.31,
+    14.91,
+    31.01,
+    38.61,
+    46.01
+  ],
+  "hook_words": "It's - 20. You got to eat your food quick. Otherwise, it's going to be cold. That was delicious. But my hands are frozen. It's so cold out here. I can only work with my hands for about 3 4"
+}

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Stream Catcher",
+  "version": "1.0",
+  "description": "Collects video manifest/file URLs a page requests, and builds the yt-dlp command for them.",
+  "permissions": ["webRequest", "storage", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "scripts": ["filter.js", "bg.js"] },
+  "action": { "default_popup": "popup.html" },
+  "browser_specific_settings": {
+    "gecko": { "id": "stream-catcher@local", "strict_min_version": "115.0" }
+  }
+}
